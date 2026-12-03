@@ -1,54 +1,111 @@
-### Hey
-***
-I'm Jeremy. A self-taught programmer with a passion for web development. 
-***
-## Courses & Certifications:
-[CS50](https://github.com/arkterra90/CS50)
+# Hi, I'm Jeremy Kuehn
 
-[CS50_Web](https://github.com/arkterra90/CS50_web)
+**Software Developer | Desktop Applications | Full-Stack Development | Infrastructure**
 
-[IBM Z Xplore Concepts](https://www.credly.com/badges/6abfc296-9439-4abe-9ce0-2e294b1726e3/public_url)
+I build software that solves real-world problems, from native desktop applications and productivity tools to web platforms and self-hosted infrastructure.
 
-## Projects:
-[Yard Water](https://github.com/arkterra90/Yard_Water)
+My background in organizational leadership, business, and technical operations shapes how I approach software engineering. I seek to understand the problem, design for the end user, and take ownership of solutions from implementation through deployment and maintenance.
 
-[Finance](https://github.com/arkterra90/Finance)
+I'm open to software engineering opportunities where I can contribute to meaningful products, solve challenging technical problems, and grow alongside an engineering team.
 
-[Wthrbsh](https://github.com/arkterra90/wthrbsh)
+---
 
-[Max_Barn](https://github.com/arkterra90/max_barn)
+## Featured Projects
 
+### [WorshipCue](https://github.com/arkterra90/WorshipCue)
 
+A native desktop presentation application designed for live production environments, with an emphasis on offline reliability and operator control.
 
-#### Languages & Tools Used
-[![C](https://img.shields.io/badge/-C-A8B9CC?logo=C&logoColor=white&style=flat)](https://www.open-std.org/jtc1/sc22/wg14/) 
-[![CSS](https://img.shields.io/badge/-CSS-1572B6?logo=CSS3&logoColor=white&style=flat)](https://www.w3.org/Style/CSS/Overview.en.html) 
-[![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=HTML5&logoColor=white&style=flat)](https://html.spec.whatwg.org/multipage/)
-[![Java](https://img.shields.io/badge/-Java-ED8B00?logo=Oracle&logoColor=white&style=flat)](https://www.java.com/en/)
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=JavaScript&logoColor=323330&style=flat)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/-Python-3776AB?logo=Python&logoColor=white&style=flat)](https://www.python.org/) 
-[![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=SQLite&logoColor=white&style=flat)](https://www.sqlite.org/index.html) 
-[![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=Bootstrap&logoColor=white&style=flat)](https://getbootstrap.com/) 
-[![Flask](https://img.shields.io/badge/-Flask-FFFFFF?logo=Flask&logoColor=black&style=flat)](https://flask.palletsprojects.com/en/2.2.x/)
-[![Git](https://img.shields.io/badge/-Git-F05032?logo=Git&logoColor=white&style=flat)](https://git-scm.com/)
-[![VSCode](https://img.shields.io/badge/-VS%20Code-007ACC?logo=Visual%20Studio%20Code&logoColor=white&style=flat)](https://code.visualstudio.com/)
+**C++17 · Qt 6 · SQLite · CMake · MIDI · MCP**
 
-#### I'm Currently Working On
-[Ruby](https://github.com/ruby/ruby)
+- Multi-display presentation architecture with independent audience and stage outputs.
+- Persistent content libraries, media playback, reusable arrangements, and service planning.
+- Local Model Context Protocol (MCP) server for AI-assisted workflows and third-party integrations.
+- Real-time MIDI input and output automation.
+- Live presentation state isolated from routine content and service-order changes.
+- Device licensing with cryptographically signed offline authorization.
 
-[Ruby On Rails](https://github.com/rails/rails)
+[Source Code & Documentation](https://github.com/arkterra90/WorshipCue)
 
-<!--
-**arkterra90/arkterra90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### [Personal Growth Tracker for Joplin](https://github.com/arkterra90/joplin-personal-growth-tracker)
 
-Here are some ideas to get you started:
+An MIT-licensed desktop plugin that transforms Markdown notes into an interactive, offline-first habit tracking and personal analytics platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**TypeScript · Node.js · CodeMirror 6 · Joplin API · Webpack**
+
+- Interactive editor controls and configurable habit tracking.
+- Monthly and annual analytics dashboards.
+- Markdown-backed data persistence that remains accessible without the plugin.
+- Historical data migration, weighted scoring, trend analysis, and conflict detection.
+- Strict TypeScript checking, 33 passing automated tests, and documented desktop acceptance testing for v1.1.1.
+
+[Source Code](https://github.com/arkterra90/joplin-personal-growth-tracker) | [Architecture](https://github.com/arkterra90/joplin-personal-growth-tracker/blob/main/docs/development.md) | [Testing & Validation](https://github.com/arkterra90/joplin-personal-growth-tracker/blob/main/docs/acceptance.md)
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | C++, TypeScript, JavaScript, Python, SQL, HTML, CSS |
+| Application Development | Qt 6, Astro, Django, Flask, Node.js, CodeMirror |
+| Databases & Integrations | SQLite, REST APIs, MCP |
+| Infrastructure | Linux, Docker, Proxmox VE, LXC, ZFS |
+| Networking & Deployment | Cloudflare, Caddy, Tailscale, DNS, Reverse Proxies |
+| Development Tools | Git, GitHub, CMake, Webpack, VS Code |
+| Engineering Practices | Automated Testing, Technical Documentation, Modular Architecture |
+
+Additional programming experience includes C, Java, and Ruby.
+
+## Infrastructure & Systems Engineering
+
+Beyond application development, I maintain a self-hosted Linux environment where I work directly with:
+
+- Bare-metal virtualization and containerized applications.
+- Application deployment and lifecycle management.
+- Network architecture, DNS, and secure remote access.
+- Reverse proxies and HTTPS infrastructure.
+- Self-hosted productivity and business applications.
+- Storage management and system troubleshooting.
+
+I enjoy understanding the entire technology stack, from the interface a user interacts with to the infrastructure that keeps it running.
+
+## Current Areas of Interest
+
+- Native and cross-platform application development
+- AI integrations and Model Context Protocol
+- Offline-first software architecture
+- Full-stack web applications
+- Infrastructure automation and self-hosted systems
+- Open-source software development
+
+## What I Bring to an Engineering Team
+
+My background extends beyond writing code. Through years of organizational leadership and business experience, I've developed strengths in:
+
+- Translating complex requirements into practical solutions.
+- Understanding business objectives and end-user needs.
+- Evaluating tradeoffs and making informed decisions.
+- Taking ownership of projects and outcomes.
+- Communicating technical concepts to nontechnical stakeholders.
+- Building systems that improve how people work.
+
+I approach software development with a product mindset: technology should serve a purpose, solve a problem, and deliver meaningful value.
+
+## Computer Science Foundations
+
+- [Harvard CS50 — Introduction to Computer Science](https://github.com/arkterra90/CS50)
+- [Harvard CS50 Web — Web Programming with Python and JavaScript](https://github.com/arkterra90/CS50_web)
+- [IBM Z Xplore Concepts — Digital Credential](https://www.credly.com/badges/6abfc296-9439-4abe-9ce0-2e294b1726e3/public_url)
+
+## Earlier Projects
+
+- [Finance](https://github.com/arkterra90/Finance)
+- [Yard Water](https://github.com/arkterra90/Yard_Water)
+- [Max Barn](https://github.com/arkterra90/max_barn)
+
+---
+
+**Build useful software. Solve meaningful problems. Take ownership.**
+
+[Explore All Repositories](https://github.com/arkterra90?tab=repositories)
